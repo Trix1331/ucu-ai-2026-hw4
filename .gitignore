@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+data/
+outputs/*
+!outputs/split.csv
+!outputs/tables.md
+!outputs/per_skill.csv
+!outputs/errors.csv
+!outputs/experiments/
+outputs/experiments/**/*.jsonl
+outputs/adapters/
+outputs/merged/
+outputs/sft/
+submissions/*.details.csv
